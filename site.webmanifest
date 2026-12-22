@@ -1,0 +1,12 @@
+{
+  "name": "Kurex Apartment",
+  "short_name": "Kurex",
+  "description": "Serviced 4-bedroom shortlet duplex in Ifako Gbagada, Lagos.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF6F1",
+  "theme_color": "#6E1A2D",
+  "icons": [
+    { "src": "/assets/logo/kurex-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

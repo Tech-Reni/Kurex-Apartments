@@ -1,0 +1,9 @@
+# Client's original photos: ~385 MB of PNGs. The site uses the web copies in assets/img/home/
+assets/img/Apartment Images/
+
+# Editor / OS / tooling
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
