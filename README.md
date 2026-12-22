@@ -22,4 +22,6 @@ Contact details, the nightly rate, map location and social links are all in [`js
 
 ## Deploying
 
-Upload everything in this repository to the web root of `kurexapartment.com`. If the domain changes, update the absolute URLs in `index.html` (canonical, Open Graph, structured data), `robots.txt` and `sitemap.xml`.
+Hosted on **GitHub Pages** from the `main` branch, using the custom domain in [`CNAME`](CNAME). Every push to `main` goes live within a minute or two.
+
+If the domain changes, update `CNAME`, plus the absolute URLs in `index.html` (canonical, Open Graph, structured data), `robots.txt` and `sitemap.xml`.
